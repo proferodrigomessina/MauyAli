@@ -1,0 +1,9 @@
+{
+  "name": "mauyali",
+  "private": true,
+  "description": "Web del casamiento de Mau y Ali + app de fotos y libro de firmas",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15",
+    "pdf-lib": "^1.17.1"
+  }
+}
