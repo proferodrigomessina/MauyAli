@@ -63,7 +63,7 @@
   .card h3{font-size:26px; color:var(--bordo); margin:8px 0 2px;}
   .card .fecha{font-family:var(--sans); font-size:14px; color:var(--tinta); letter-spacing:.04em;}
   .card .lugar{color:var(--suave); font-size:14px; margin-top:10px;}
-  .card a.map{display:inline-block; margin-top:14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase;
+  .card .map{display:inline-block; margin-top:14px; font-size:12px; letter-spacing:.1em; text-transform:uppercase;
         color:var(--bordo); text-decoration:none; border:1px solid var(--bordo); border-radius:30px; padding:8px 20px;}
 
   /* DRESS */
@@ -99,6 +99,15 @@
          border:1px solid rgba(255,255,255,.4); border-radius:20px; padding:7px 14px; font-family:var(--sans);
          font-size:11px; letter-spacing:.12em; text-transform:uppercase; cursor:pointer;}
   #intro.playing #saltar{display:block;}
+
+  /* ALMUERZO */
+  .almuerzo .precio{font-size:14px; color:var(--tinta); margin-top:8px;}
+  .almuerzo .precio span{display:block; color:var(--suave); font-size:12.5px; margin-top:2px;}
+  .almuerzo .nota{font-family:var(--serif); font-style:italic; font-size:17px; color:var(--suave); margin:14px auto 0; max-width:320px; line-height:1.35;}
+  .almuerzo .plazo{font-size:12.5px; color:var(--bordo); margin-top:12px; letter-spacing:.02em;}
+  .almuerzo .acciones{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:4px;}
+  .card button.map{background:none; cursor:pointer; font-family:var(--sans);}
+  .card .map.lleno{background:var(--bordo); color:#fff;}
 
   /* RSVP */
   .rsvp{text-align:center; background:var(--marfil-2);}
@@ -182,9 +191,22 @@
         <div class="card">
           <div class="k">Civil</div>
           <h3>Jueves 7 de Enero</h3>
-          <div class="fecha">Horario a confirmar</div>
+          <div class="fecha">11:30 hs</div>
           <div class="lugar">Lino Lagos 1702, Aldo Bonzi</div>
           <a class="map" href="https://www.google.com/maps/search/?api=1&query=Lino+Lagos+1702+Aldo+Bonzi" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+        <div class="card almuerzo">
+          <div class="k">Después del civil</div>
+          <h3>Almuerzo</h3>
+          <div class="fecha">Parrilla libre en el bodegón</div>
+          <div class="lugar"><b>El Boliche de Darío</b> · Villa Luro</div>
+          <div class="precio">Valor aprox. <b>$38.500</b> <span>(sin bebida incluida)</span></div>
+          <p class="nota">La invitación es sin compromiso. Si no pueden, ¡nos vemos el 9 de enero para la fiesta!</p>
+          <p class="plazo">Confirmá antes del <b>30/12</b> para que podamos reservar la mesa.</p>
+          <div class="acciones">
+            <a class="map" href="https://www.google.com/maps/search/?api=1&query=El+Boliche+de+Dario+Villa+Luro" target="_blank" rel="noopener">Cómo llegar</a>
+            <button class="map lleno" id="almuerzo" type="button">Confirmar almuerzo</button>
+          </div>
         </div>
         <div class="card">
           <div class="k">Fiesta de boda</div>
@@ -314,6 +336,9 @@
   });
   document.getElementById('form').addEventListener('input', function(){
     document.getElementById('err').textContent = "";
+  });
+  document.getElementById('almuerzo').addEventListener('click', function(){
+    abrirWhatsApp("¡Hola Mau y Ali! 🍖 Confirmo el almuerzo después del civil en El Boliche de Darío (7/1).\nNombre: \nCantidad de personas: ");
   });
   //JS_FORM_START
   function campos(){
