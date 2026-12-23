@@ -1,0 +1,51 @@
+// Lista de invitados con tarjeta (los acompañantes no tienen QR).
+// code: va en el QR (?i=CODE) · saludo: lo que ve el invitado · carpeta: subcarpeta en Drive/Fotos
+export const GUESTS = {
+  "4TH6GW": {"nombre": "Bauti", "saludo": "Bauti", "carpeta": "Bauti", "grupo": "Familia"},
+  "BFV8HW": {"nombre": "María", "saludo": "María", "carpeta": "María", "grupo": "Familia"},
+  "QYTWJ6": {"nombre": "Marcos", "saludo": "Marcos", "carpeta": "Marcos", "grupo": "Familia"},
+  "HCA3KT": {"nombre": "Leo", "saludo": "Leo", "carpeta": "Leo", "grupo": "Familia"},
+  "HWQQF4": {"nombre": "Marcela", "saludo": "Marcela", "carpeta": "Marcela", "grupo": "Familia"},
+  "A9FNWU": {"nombre": "Tiago", "saludo": "Tiago", "carpeta": "Tiago", "grupo": "Familia"},
+  "FN7W4V": {"nombre": "Claudia", "saludo": "Claudia", "carpeta": "Claudia", "grupo": "Familia"},
+  "PX9V53": {"nombre": "Fabricio", "saludo": "Fabricio", "carpeta": "Fabricio", "grupo": "Familia"},
+  "RN8EVN": {"nombre": "Carlos", "saludo": "Carlos", "carpeta": "Carlos", "grupo": "Familia"},
+  "KTBEQH": {"nombre": "Daina", "saludo": "Daina", "carpeta": "Daina", "grupo": "Familia"},
+  "S44HPG": {"nombre": "Inés y Roberto", "saludo": "Inés y Roberto", "carpeta": "Inés y Roberto", "grupo": "Familia"},
+  "HS78MP": {"nombre": "Micaela", "saludo": "Micaela", "carpeta": "Micaela", "grupo": "Familia"},
+  "R2Y8XC": {"nombre": "Débora", "saludo": "Débora", "carpeta": "Débora", "grupo": "Familia"},
+  "5JZJH5": {"nombre": "Yanina", "saludo": "Yanina", "carpeta": "Yanina (Familia)", "grupo": "Familia"},
+  "BP8P25": {"nombre": "Daiana", "saludo": "Daiana", "carpeta": "Daiana", "grupo": "Familia"},
+  "MEEXU6": {"nombre": "Oscar", "saludo": "Oscar", "carpeta": "Oscar", "grupo": "Familia"},
+  "M2D6DQ": {"nombre": "Osvaldo", "saludo": "Osvaldo", "carpeta": "Osvaldo", "grupo": "Familia"},
+  "YN4736": {"nombre": "Roxana", "saludo": "Roxana", "carpeta": "Roxana", "grupo": "Familia"},
+  "HVW8F5": {"nombre": "Lili", "saludo": "Lili", "carpeta": "Lili", "grupo": "Familia"},
+  "9JMCEC": {"nombre": "Ariel", "saludo": "Ariel", "carpeta": "Ariel", "grupo": "Familia"},
+  "T4WQ4B": {"nombre": "Eliana", "saludo": "Eliana", "carpeta": "Eliana", "grupo": "Familia"},
+  "X9AP7B": {"nombre": "Mica", "saludo": "Mica", "carpeta": "Mica", "grupo": "Amigos"},
+  "B4KSNX": {"nombre": "Anto Britto", "saludo": "Anto Britto", "carpeta": "Anto Britto", "grupo": "Amigos"},
+  "G83UT6": {"nombre": "Seba", "saludo": "Seba", "carpeta": "Seba", "grupo": "Amigos"},
+  "4GZ37Y": {"nombre": "Damián Ortega", "saludo": "Damián Ortega", "carpeta": "Damián Ortega", "grupo": "Amigos"},
+  "P78PBF": {"nombre": "Germán", "saludo": "Germán", "carpeta": "Germán", "grupo": "Amigos"},
+  "RB37JX": {"nombre": "Rodri", "saludo": "Rodri", "carpeta": "Rodri", "grupo": "Amigos"},
+  "VJBCS8": {"nombre": "Damián Prietto", "saludo": "Damián Prietto", "carpeta": "Damián Prietto", "grupo": "Amigos"},
+  "Q3J5P3": {"nombre": "Dardo", "saludo": "Dardo", "carpeta": "Dardo", "grupo": "Amigos"},
+  "EJ6NS3": {"nombre": "Fede", "saludo": "Fede", "carpeta": "Fede", "grupo": "Amigos"},
+  "K6UD52": {"nombre": "Damián Rivero", "saludo": "Damián Rivero", "carpeta": "Damián Rivero", "grupo": "Amigos"},
+  "S6NQRB": {"nombre": "Herni", "saludo": "Herni", "carpeta": "Herni", "grupo": "Amigos"},
+  "CFBWGY": {"nombre": "Rosa Beatriz Leguizamón (La Patro)", "saludo": "Patro", "carpeta": "Rosa Beatriz Leguizamón (La Patro)", "grupo": "Amigos"},
+  "UPKBX2": {"nombre": "Yamila", "saludo": "Yamila", "carpeta": "Yamila", "grupo": "Amigos"},
+  "A4HJ2G": {"nombre": "Antonella", "saludo": "Antonella", "carpeta": "Antonella", "grupo": "Amigos"},
+  "A7R7WU": {"nombre": "Tatiana", "saludo": "Tatiana", "carpeta": "Tatiana", "grupo": "Amigos"},
+  "25GTH2": {"nombre": "Rocío Baiter", "saludo": "Rocío Baiter", "carpeta": "Rocío Baiter", "grupo": "Amigos"},
+  "K3RVK7": {"nombre": "Yanina", "saludo": "Yanina", "carpeta": "Yanina (Amigos)", "grupo": "Amigos"},
+  "7GTKH7": {"nombre": "Julieta", "saludo": "Julieta", "carpeta": "Julieta", "grupo": "Amigos"},
+  "8RHTKD": {"nombre": "Johana", "saludo": "Johana", "carpeta": "Johana", "grupo": "Amigos"},
+  "UJAPT4": {"nombre": "Cristian", "saludo": "Cristian", "carpeta": "Cristian", "grupo": "Amigos"},
+  "D2FNNZ": {"nombre": "Gonza", "saludo": "Gonza", "carpeta": "Gonza", "grupo": "Amigos"},
+};
+
+export function findGuest(code) {
+  if (!code) return null;
+  return GUESTS[String(code).trim().toUpperCase()] || null;
+}
